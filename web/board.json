@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24T09:50:48Z",
-  "scannedTo": 536247949,
+  "updated": "2026-12-25T02:41:57Z",
+  "scannedTo": 536463584,
   "autoCashContract": "0x679399608d973c2476d1D9ECd8eB1150e97936Ec",
   "totals": {
     "freezes": 5,
     "people": 3,
-    "open": 2,
+    "open": 1,
     "paidOut": 0,
     "feesPaid": 4.81,
     "won": 0,
-    "finished": 3
+    "finished": 4
   },
   "cards": [
     {
@@ -50,7 +50,7 @@
       "frozenPrice": 2326.86,
       "fee": 2.631032,
       "ends": 1798159363,
-      "status": "open",
+      "status": "ended",
       "worthNow": 0,
       "autoCash": true
     },
